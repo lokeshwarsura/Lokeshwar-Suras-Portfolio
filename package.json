@@ -1,0 +1,14 @@
+{
+  "name": "lokeshwar-sura-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node src/build.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "6.0.0",
+    "esbuild": "0.24.0",
+    "opentype.js": "1.3.4",
+    "three": "0.170.0"
+  }
+}
