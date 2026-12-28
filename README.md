@@ -2,7 +2,7 @@
 
 **Live site: https://lokeshwar-suras-portfolio.vercel.app**
 
-A 3D portfolio for Lokeshwar Sura, software and AI engineer. The projects circle on floating displays that show the real apps, followed by skills, internships and contact details. It runs on Three.js and plain JavaScript, with no framework.
+A 3D portfolio of Lokeshwar Sura, software and AI engineer. The projects circle on floating displays that show the real apps, followed by skills, internships and contact details. It runs on Three.js and plain JavaScript, with no framework.
 
 ## Project layout
 
