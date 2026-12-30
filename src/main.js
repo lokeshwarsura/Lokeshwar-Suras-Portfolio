@@ -47,7 +47,7 @@ function drag0(){return root.classList.contains('jump')}
 let finger=0,movedAt=-1e3;const moving=()=>!!(trip||aim!=null||finger||performance.now()-movedAt<160);
 addEventListener('scroll',()=>{movedAt=performance.now()},{passive:true});for(const k of['touchstart','touchmove'])addEventListener(k,()=>{finger=1},{passive:true});for(const k of['touchend','touchcancel'])addEventListener(k,e=>{if(!e.touches.length)finger=0},{passive:true});
 // start downloading the pictures of the opening straight away, while the studio is being built
-let lowres=Math.min(innerWidth,innerHeight)<560;const files={},file=n=>files[n]??=fetch(`img/${lowres?'small/':''}${n}.webp`).then(r=>r.blob()).catch(e=>{delete files[n];throw e});if(!flat())for(const n of['pit1','cargo1','biz2','loan1','work1'])file(n).catch(()=>{});
+let lowres=Math.min(innerWidth,innerHeight)<560;const files={},file=n=>files[n]??=fetch(`img/${lowres?'small/':''}${n}.webp?v=${IMGV[n]}`).then(r=>r.blob()).catch(e=>{delete files[n];throw e});if(!flat())for(const n of['pit1','cargo1','biz2','loan1','work1'])file(n).catch(()=>{});
 /* ---------- the studio ---------- */
 try{await start()}catch(e){console.error(e);root.classList.add('nogl');fit();ui()}
 // hand the page back to the browser between steps, so it stays responsive while the studio is built
