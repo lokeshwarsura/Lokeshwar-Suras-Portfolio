@@ -107,3 +107,9 @@ body{font-size:calc(17px + 17*(var(--u) - 1px))}header a,summary{font-size:calc(
 /* the narrowest phones */
 @media(min-width:300px) and (max-width:340px) and (max-aspect-ratio:21/20){#now{font-size:13px}html:not(.nogl) section:not(#start) .panel{font-size:14px;line-height:1.36}section:not(#start) .panel h2{font-size:24px}.panel :is(.note,.kit,dd,.rows span){font-size:13px;line-height:1.36}dl div,.rows li{padding-block:5px}}
 .nogl .panel{translate:none!important}
+/* phones: every project shares one frame, and spare room is spread through its words */
+@media(max-aspect-ratio:21/20){html:not(.nogl) .pj{display:flex;flex-direction:column;justify-content:space-between}html:not(.nogl) .pj>*{flex:none}html:not(.nogl) .pj>:not(.links){margin-top:0!important}html:not(.nogl) .pj>:last-child{margin-bottom:0!important}html:not(.nogl) .pj .steps li{padding-block:calc(1px + var(--s,0px)*.055)}}
+/* the project's name sits in the middle, the arrows never shift, and pause hangs off the side */
+#ring a{width:12.8em;min-width:0}#rz{position:absolute;left:100%}
+@media(max-width:400px){#ring a{font-size:15px}}
+@media(max-aspect-ratio:21/20) and (max-width:319px),(max-aspect-ratio:21/20) and (max-height:519px){#ring a{width:auto}#rz{position:static}}
