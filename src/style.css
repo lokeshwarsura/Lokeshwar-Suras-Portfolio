@@ -106,3 +106,4 @@ body{font-size:calc(17px + 17*(var(--u) - 1px))}header a,summary{font-size:calc(
 .btn{font-size:calc(16*var(--u));min-height:calc(46*var(--u))}#mail{font-size:calc(20*var(--u))}.links{gap:12px}}
 /* the narrowest phones */
 @media(min-width:300px) and (max-width:340px) and (max-aspect-ratio:21/20){#now{font-size:13px}html:not(.nogl) section:not(#start) .panel{font-size:14px;line-height:1.36}section:not(#start) .panel h2{font-size:24px}.panel :is(.note,.kit,dd,.rows span){font-size:13px;line-height:1.36}dl div,.rows li{padding-block:5px}}
+.nogl .panel{translate:none!important}
